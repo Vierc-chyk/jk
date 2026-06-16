@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Topic Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg1"></div>
+  <div class="bg-glow bg2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>Daily Topic Blog</h1>
+    </div>
+    <p class="tagline">Post your own topics and let visitors read the newest one first.</p>
+  </header>
+
+  <main class="container">
+    <section class="hero card fade-in">
+      <div>
+        <p class="eyebrow">Today’s post</p>
+        <h2 id="topicTitle">Loading...</h2>
+        <p id="topicDate" class="date-line"></p>
+      </div>
+      <div class="hero-badge">New</div>
+    </section>
+
+    <section class="card slide-up">
+      <h3 class="section-title">Topic of the day</h3>
+      <p id="topicBody" class="topic-body"></p>
+    </section>
+
+    <section class="card">
+      <h3 class="section-title">Post a new topic</h3>
+      <form id="postForm" class="post-form">
+        <input type="text" id="postTitle" placeholder="Topic title" required maxlength="80">
+        <textarea id="postBody" placeholder="Write your topic here..." required maxlength="500"></textarea>
+        <button type="submit" class="btn">Publish Topic</button>
+      </form>
+      <p class="small-note">Posts are saved in this browser using local storage.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card hover-lift">
+        <h3>Simple posting</h3>
+        <p>Add a topic any time without login.</p>
+      </article>
+
+      <article class="card hover-lift">
+        <h3>Fresh look</h3>
+        <p>Cool fonts, glow effects, and smooth motion.</p>
+      </article>
+
+      <article class="card hover-lift">
+        <h3>GitHub Pages ready</h3>
+        <p>Works as a static site you can publish free.</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h3 class="section-title">Recent topics</h3>
+      <div id="topicList" class="topic-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for everyday posting on GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
